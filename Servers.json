@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Test server",
+    "color": "FF0000",
+    "dopname": "1",
+    "ip": "185.207.214.14",
+    "port": 3461,
+    "id": 1,
+    "online": 0,
+    "maxonline": 50,
+    "recommend": true,
+    "newstatus": false,
+    "edittime": "",
+    "edittype": 0,
+    "mult": 1
+  },
+  {
+    "name": "SERVER 2",
+    "color": "00FF00",
+    "dopname": "2",
+    "ip": "222.222.222.222",
+    "port": 7778,
+    "id": 2,
+    "online": 0,
+    "maxonline": 1000,
+    "recommend": false,
+    "newstatus": false,
+    "edittime": "",
+    "edittype": 0,
+    "mult": 1
+  },
+  {
+    "name": "SERVER 3",
+    "color": "0000FF",
+    "dopname": "3",
+    "ip": "333.333.333.333",
+    "port": 7779,
+    "id": 3,
+    "online": 0,
+    "maxonline": 1000,
+    "recommend": false,
+    "newstatus": true,
+    "edittime": "",
+    "edittype": 0,
+    "mult": 1
+  }
+]
