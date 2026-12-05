@@ -15,11 +15,11 @@
     "mult": 1
   },
   {
-    "name": "SERVER 2",
+    "name": "HOLI",
     "color": "00FF00",
     "dopname": "2",
-    "ip": "222.222.222.222",
-    "port": 7778,
+    "ip": "188.127.241.8",
+    "port": 1293,
     "id": 2,
     "online": 0,
     "maxonline": 1000,
